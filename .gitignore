@@ -1,0 +1,17 @@
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.local
+.next/
+build/
+dist/
+.vscode/
+.idea/
+.DS_Store
+*.log
+coverage/
+htmlcov/
+uploads/
+media/
